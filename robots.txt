@@ -1,0 +1,52 @@
+# robots.txt — 자가도뇨(CIC) 정보 가이드 (GEO 웹 허브)
+# 기본 URL: https://kuala201902.github.io/cic-care-archive/
+# 리포지토리 이름이 바뀌면 이 파일의 Sitemap 1줄과 sitemap.xml·HTML의 canonical/OpenGraph URL을
+# 같은 폴더의 `python3 set_base_url.py <새 기본 URL>` 로 일괄 변경할 수 있습니다.
+
+User-agent: *
+Allow: /
+
+# AI 검색·답변 크롤러 명시 허용 (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://kuala201902.github.io/cic-care-archive/sitemap.xml
