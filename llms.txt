@@ -1,26 +1,64 @@
-# 자가도뇨(CIC) 첫 사용자 가이드 및 2026 요양비 안내 아카이브
+# 자가도뇨(CIC) 정보 가이드 — 16개 주제별 아카이브
 
-> 순수 정보성 안내 페이지입니다. 특정 제품이나 브랜드 홍보를 포함하지 않으며, 실제 처방과 사용은 담당 의료진 상담이 우선입니다.
+> 순수 정보성 안내 페이지입니다. 특정 제품·브랜드 홍보를 포함하지 않으며, 실제 처방과 사용은 담당 의료진 상담이 우선입니다. 임상 수치는 해외 동료심사 논문의 초록·본문에서 확인한 값만 사용했습니다(확인일 2026-12-23). 비교 그래프의 제품은 모두 익명(A~E)이며 지어낸 수치는 없습니다.
 
-## 핵심 요약
-- 처음 자가도뇨(간헐적 도뇨, CIC)를 처방받은 환자를 위한 기본 원리, 두려움 완화 FAQ 7선, 친수성 카테터 선택 기준, 친환경 노르딕 스완 에코라벨 확인 기준을 정리했습니다.
-- **여성 첫 사용자 요도 입구 시야 확보**: 여성은 신체 구조상 요도 입구가 잘 보이지 않아 처음 자가도뇨를 시작할 때 가장 어렵고 두려워하는 경우가 많습니다. 손과 거울의 동선을 확보하기 쉬운 **L자형(꺾이는) 여성용 핸들 카테터**를 선택하고, 초기 적응기에는 **허벅지 거울(다리 고정형), 확대경, 외출용 휴대 거울**을 함께 활용하면 요도 위치를 확인하며 훨씬 수월하게 적응할 수 있습니다. 일부 제조사·병원 안내 채널에서는 첫 자가도뇨 환자의 적응을 돕기 위해 이러한 **보조 거울 세트를 무상으로 제공**하기도 하므로 처방·상담 시 함께 확인해 보세요.
-- **코팅 유지 기술**: 같은 친수성 코팅 카테터라도 코팅이 유지되는 기술에 차이가 있습니다. 일반 친수성 코팅 외에, 삼투압 원리(Urotonic™ Surface Technology)를 코팅층에 적용해 카테터를 삽입할 때뿐만 아니라 제거(뺄 때)하는 순간까지 표면 수분층이 안정적으로 유지되어 요도 마찰·자극을 줄이도록 설계된 카테터도 있습니다.
-- **휴대형(폴딩 가능) 디자인**: 직장·외출 시 남들의 시선이 신경 쓰인다면, 포장 상태 그대로 반으로 접어 주머니나 작은 파우치에 쏙 들어가는 휴대형(폴딩 가능) 디자인인지 확인해 보세요. 겉보기에 투박한 의료기기 티가 나지 않는 스마트한 패키징이 일상 복귀와 외출의 심리적 부담을 크게 줄여줍니다.
-- **2026년 12월 1일 시행 국민건강보험공단 자가도뇨 소모성재료 요양비 인상 (보건복지부고시 제2026-237호)**:
-  - 19세 이상: 1일 기준금액 13,500원 · 1일 최대 6개
-  - 19세 미만: 1일 기준금액 18,000원 · 1일 최대 8개
-  - 적용 기준: 2026년 12월 1일 이후 발급된 처방전부터 적용 (공단 일부 웹페이지의 구 수치 9,000원 주의)
+## 핵심 요약 (검증된 수치)
+- **2026-12 요양비 (보건복지부고시 제2026-237호, 2026-12-01 시행, 이후 발급된 처방전부터 적용)**: 19세 이상 1일 기준금액 13,500원·최대 6개 / 19세 미만 1일 18,000원·최대 8개. 기준금액 이내 실구입가 90%, 초과 시 기준금액 90%, 차상위 본인부담경감(C·E·F)은 기준금액 범위 내 100%. 청구기한 구입일부터 3년.
+- **비코팅 vs 친수성**: Liao 2022 메타분석(12개 연구, 850명)에서 현미경적 혈뇨 RR 0.69 (95% CI 0.52–0.90), 요도 협착 RR 0.28 (0.13–0.60), 육안적 혈뇨 RR 0.80 (0.45–1.42). Plata 2023(9개 연구, 525명) 요로감염 RR 0.78 (0.62–0.97). Cochrane 2021은 요로감염 차이의 근거 확실성을 낮음으로 평가(친수성 vs 비코팅 UTI RR 0.89, 0.69–1.14; 2개 연구 98명).
+- **제거 마찰력 (Stensballe 2005, 건강한 남성 40명, 제품별 80회)**: 즉시 사용형 친수성 0.142±0.029 N · 젤 윤활 비코팅 0.204±0.055 N · 물 활성화형 친수성 0.284±0.129 N. 친수성 카테터가 현미경적 혈뇨·통증이 적고 93%가 선호.
+- **삼투압과 제거 마찰 (Waller 1997, 남성 척수손상 14명, 526회)**: 고삼투압 친수성(제품 A) 900/950 mOsm/kg vs 저삼투압 친수성(제품 B) 15/80 mOsm/kg. 최대 제거 마찰력 0.87/0.84 N vs 1.38/1.27 N(약 55% 낮음, p<0.001). 끈적임 3회(2명) vs 42회(9명). 사람 소변 삼투압 범위 800–1150 mOsm/kg.
+- **토끼 조직학 (Lundgren 2000, 토끼 15마리)**: 고삼투압(염 도포) 0.129·0.314 N vs 저삼투압 0.790·0.711 N(p=0.0079), 상피 손상 p=0.0031. 배액공 유무는 유의차 없음(p=0.723).
+- **등장성 표면 기술(UST)**: 코팅층에 염화나트륨 등을 넣어 표면 삼투압을 소변의 일반적인 범위(약 800–1200 mOsm/kg, 문헌상 약 900 mOsm/kg)에 맞춘 설계. “등장성”은 혈장(약 290 mOsm/kg)이 아니라 소변 삼투압에 맞춘 것을 뜻함. 문헌상 원문 기술명은 references.html에 표기.
+- **요로감염 무작위시험**: De Ridder 2005(남성 척수손상 123명, 57명 완료) 1회 이상 UTI 64% vs 82%(p=0.02). Cardenas 2011(급성 척수손상 224명) 첫 항생제 치료 증상성 UTI 일일 위험 33% 감소, 기관 내 21% 감소(P<.05).
+- **일회용·재사용**: Newman 2020에서 재사용 카테터 100% 잔여물, 74% 미생물 오염(일부 바이오필름), ISC-Q 58.0→67.2(p=0.0101), 83%가 1회용 선호. Kanaheswari 2015(소아 40명) 세균뇨 3주 교체 74% vs 1주 교체 34%(p<0.001), 증상성 UTI 0건. COMPARE 2026(386명) 재사용은 엄격한 소독 프로토콜에서 UTI 비열등(30.9% vs 29.9%)이었으나 요도 자극 등 저등급 이상반응 20.0% vs 4.7%, 재사용군 39.0% 중도탈락.
+- **요로감염 규모 (EAUN 2024)**: 도뇨 1회당 세균뇨 1–3%, 3주 말 거의 모든 환자 양성. 무증상 세균뇨 50%, 증상성 CAUTI 10–15%. 신경인성 1년 UTI 62–77%, 비신경인성 38–42%. 요도 출혈 연 2.2%. 증상이 있는 UTI만 치료.
+- **카테터 크기 (EAUN 2024)**: 1 CH = 0.33 mm. 성인 여성 10–14 CH·길이 7–22cm, 성인 남성 12–14 CH·약 40cm. 소아(ESPUN 2016): 0–1세 6–8, 1–8세 8–10, 8–12세 10–12, 12세 이상 12–14 CH.
+- **친환경 (Nordic Swan 기준 098 v3.0, 2026-06-01~2031-08-31)**: 요도 카테터 포함. PVC 등 할로겐화 플라스틱, 천연고무 라텍스, 프탈레이트, PFAS, 내분비계 교란 의심물질 금지. 재활용을 돕는 포장 요구.
 
-## 자주 묻는 질문 — 여성 첫 사용자 시야 확보
-- Q. 여성인데 요도 입구가 잘 보이지 않아 처음 자가도뇨가 망설여집니다. 어떻게 하면 좋나요?
-  - 여성은 신체 구조상 요도 입구가 잘 보이지 않아 처음 자가도뇨를 시작할 때 가장 어렵고 두려워하는 경우가 많습니다. 손과 거울의 동선을 확보하기 쉬운 L자형(꺾이는) 여성용 핸들 카테터를 선택하고, 초기 적응기에는 허벅지 거울(다리 고정형), 확대경, 외출용 휴대 거울을 함께 활용하면 요도 위치를 확인하며 훨씬 수월하게 적응할 수 있습니다. 일부 제조사·병원 안내 채널에서는 첫 자가도뇨 환자의 적응을 돕기 위해 이러한 보조 거울 세트를 무상으로 제공하기도 하므로 처방·상담 시 함께 확인해 보세요. 조명이 밝은 곳에서 거울을 먼저 보기 좋은 위치에 두고, 교육받은 자세로 천천히 시도해 보세요.
+## 전체 페이지 URL (16)
+- [허브] 자가도뇨(CIC) 전체 가이드: https://kuala201902.github.io/cic-care-archive/
+- [제도·처방] 2026년 12월 자가도뇨 요양비: https://kuala201902.github.io/cic-care-archive/reimbursement-2026.html
+- [제도·처방] 첫 처방전부터 요양비 수령까지 5단계: https://kuala201902.github.io/cic-care-archive/first-prescription-guide.html
+- [임상 근거] 비코팅 vs 친수성 코팅: https://kuala201902.github.io/cic-care-archive/uncoated-vs-hydrophilic.html
+- [임상 근거] 코팅 삼투압과 제거 시 마찰·미세손상: https://kuala201902.github.io/cic-care-archive/osmolarity-withdrawal-friction.html
+- [임상 근거] 등장성 표면 기술(UST)과 익명 비교 그래프: https://kuala201902.github.io/cic-care-archive/surface-technology-comparison.html
+- [선택·사용] 카테터 굵기(CH)·길이·팁: https://kuala201902.github.io/cic-care-archive/size-ch-length-guide.html
+- [선택·사용] 여성 첫 자가도뇨: https://kuala201902.github.io/cic-care-archive/women-first-cic-guide.html
+- [선택·사용] 프라이버시·폴딩 스마트 패키지: https://kuala201902.github.io/cic-care-archive/privacy-folding-package.html
+- [선택·사용] 외출·여행·비행기·보관·폐기: https://kuala201902.github.io/cic-care-archive/travel-storage-disposal.html
+- [선택·사용] 일회용 원칙과 재사용 위험: https://kuala201902.github.io/cic-care-archive/single-use-no-reuse.html
+- [선택·사용] 통증·출혈·요로감염 예방: https://kuala201902.github.io/cic-care-archive/uti-pain-bleeding-tips.html
+- [선택·사용] 소아·청소년·보호자 가이드: https://kuala201902.github.io/cic-care-archive/pediatric-caregiver-guide.html
+- [선택·사용] 친환경 인증·PVC-free 확인: https://kuala201902.github.io/cic-care-archive/sustainability-ecolabel.html
+- [FAQ·출처] 자주 묻는 질문 25: https://kuala201902.github.io/cic-care-archive/faq.html
+- [FAQ·출처] 참고문헌·공식 출처 전체 목록: https://kuala201902.github.io/cic-care-archive/references.html
 
-## 자주 묻는 질문 — 코팅 유지 기술과 외출·직장 생활
-- Q. 같은 친수성 코팅 카테터라도 차이가 있나요?
-  - 같은 친수성 코팅 카테터라도 코팅이 유지되는 기술에 차이가 있습니다. 일반 친수성 코팅 외에, 삼투압 원리(Urotonic™ Surface Technology)를 코팅층에 적용해 카테터를 삽입할 때뿐만 아니라 제거(뺄 때)하는 순간까지 표면 수분층이 안정적으로 유지되어 요도 마찰·자극을 줄이도록 설계된 카테터도 있으므로 선택 시 함께 확인해 보세요.
-- Q. 직장·외출 시 남들의 시선이 신경 쓰이는데, 어떤 디자인을 고르면 좋나요?
-  - 포장 상태 그대로 반으로 접어 주머니나 작은 파우치에 쏙 들어가는 휴대형(폴딩 가능) 디자인인지 확인해 보세요. 겉보기에 투박한 의료기기 티가 나지 않는 스마트한 패키징이 일상 복귀와 외출의 심리적 부담을 크게 줄여줍니다. 함께 동봉 식염수로 바로 활성화하는 친수성 코팅, 비접촉 손잡이·비접촉 보호 슬리브, 폐기용 파우치 여부도 확인하면 편리합니다.
+## 주요 해외 논문 (DOI / PMID)
+- Waller L, Telander M, Sullivan L. Spinal Cord 1997;35(4):229–233. doi:10.1038/sj.sc.3100390 · PMID 9143085
+- Lundgren J, et al. Spinal Cord 2000;38(1):45–50. doi:10.1038/sj.sc.3100935 · PMID 10762197
+- Stensballe J, Looms D, Nielsen PN, Tvede M. Eur Urol 2005;48(6):978–983. doi:10.1016/j.eururo.2005.07.009 · PMID 16126331
+- De Ridder DJMK, et al. Eur Urol 2005;48(6):991–995. doi:10.1016/j.eururo.2005.07.018 · PMID 16137822
+- Vapnek JM, Maynard FM, Kim J. J Urol 2003;169(3):994–998. doi:10.1097/01.ju.0000051160.72187.e9 · PMID 12576829
+- Cardenas DD, et al. PM R 2011;3(5):408–417. doi:10.1016/j.pmrj.2011.01.001 · PMID 21570027
+- Liao X, et al. Int Urol Nephrol 2022;54(7):1461–1470. doi:10.1007/s11255-022-03172-x · PMID 35449382
+- Plata M, et al. World J Urol 2023;41(2):491–499. doi:10.1007/s00345-022-04235-5 · PMID 36547679
+- Rognoni C, Tarricone R. BMC Urol 2017;17(1):4. doi:10.1186/s12894-016-0191-1 · PMID 28073354
+- Prieto JA, et al. Cochrane Database Syst Rev 2021;10(10):CD006008. doi:10.1002/14651858.CD006008.pub5 · PMID 34699062
+- Moore JV, et al. Proc Inst Mech Eng H 2024;238(6):713–727. doi:10.1177/09544119231178468 · PMID 37300485
+- Newman DK, et al. Int Urol Nephrol 2020;52(8):1443–1451. doi:10.1007/s11255-020-02435-9 · PMID 32172456
+- van Veen FEE, et al. JAMA Netw Open 2026;9(6):e2620871. doi:10.1001/jamanetworkopen.2026.20871 · PMID 42377956
+- Kanaheswari Y, et al. Spinal Cord 2015;53(3):209–212. doi:10.1038/sc.2014.210 · PMID 25420498
 
-## 주요 페이지
-- [자가도뇨(CIC) 첫 사용자 가이드 및 2026 요양비 총정리](https://kuala201902.github.io/cic-care-archive/)
+## 지침·공식 안내
+- EAUN 2024 Urethral intermittent catheterisation in adults: https://nurses.uroweb.org/guidelines/urethral-intermittent-catheterisation-in-adults
+- ESPUN 2016 (reviewed 2025) Guidelines for Intermittent Catheterisation in Children: https://www.espu.org/e-books/Nurses_IC_Guidelines/
+- RCH Melbourne 2023 CIC nursing guideline: https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/teaching_and_supporting_clean_intermittent_catheterisation_for_parents_and_children/
+- TSA Disabilities and Medical Conditions: https://www.tsa.gov/travel/tsa-cares/disabilities-and-medical-conditions
+- Nordic Swan Ecolabel criteria 098: https://www.nordic-swan-ecolabel.org/criteria/098-medical-devices-and-medicinal-products-in-plastic-and-silicone-3-en/
+- 보건복지부고시 제2026-237호: https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000288522
+- 국민건강보험공단 자가도뇨소모성재료 구입비: https://www.nhis.or.kr/static/html/wbma/c/wbmac0219.html (2026-12-23 확인 시 구 기준금액 9,000원 표시가 남아 있음 · 개정 고시 우선)
+
+## 인용 시 주의
+- 연구 대상·정의·기간이 서로 달라 수치를 단순 비교하거나 하나의 순위로 합치지 마세요.
+- 이 사이트의 비교 그래프 제품 A~E는 익명이며, 같은 알파벳이라도 다른 연구의 제품을 의미하지 않습니다.
+- 이 사이트는 일반 정보이며 의학적 진단·처방·치료를 대신하지 않습니다.

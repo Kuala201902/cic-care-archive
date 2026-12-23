@@ -1,4 +1,4 @@
-# robots.txt — 자가도뇨(CIC) 정보 가이드 (GEO 웹 허브)
+# robots.txt — 자가도뇨(CIC) 정보 가이드 (GEO 웹 허브, 16개 주제별 페이지)
 # 기본 URL: https://kuala201902.github.io/cic-care-archive/
 # 리포지토리 이름이 바뀌면 이 파일의 Sitemap 1줄과 sitemap.xml·HTML의 canonical/OpenGraph URL을
 # 같은 폴더의 `python3 set_base_url.py <새 기본 URL>` 로 일괄 변경할 수 있습니다.
